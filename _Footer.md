@@ -1,2 +1,1 @@
----
-* **[Home](README.md)**
+**[Home](wiki)**
